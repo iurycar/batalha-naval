@@ -153,9 +153,9 @@ def iniciar():
     num_navios = int(input("\nInforme a quantidade de navios no jogo (ex. 10): "))
 
     partida = Jogo(tabuleiro, tabuleiro_ataque, jogador_navios, adversario_navios)
-    partida.definirPos()                # Posiciona os navios do jogador
+    partida.definirPos(num_navios)                # Posiciona os navios do jogador
 
-    partida.definirPos(jogador=False)   # Posiciona os navios do adversário
+    partida.definirPos(num_navios, jogador=False)   # Posiciona os navios do adversário
 
     #print("\nNavio adversario: ", adversario_navios)
     #print("Navio jogador: ", jogador_navios)
